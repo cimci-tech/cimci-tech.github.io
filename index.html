@@ -236,6 +236,92 @@ header .wrap {
     padding: 32px 0 40px;
   }
 }
+    .founder-profile {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 36px;
+  align-items: start;
+  margin-top: 40px;
+}
+
+.founder-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.founder-profile h3 {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+.founder-title {
+  margin: 0 0 20px;
+  color: var(--teal);
+  font-weight: bold;
+}
+
+.founder-bio p {
+  margin: 0 0 18px;
+  font-size: 18px;
+}
+
+.founder-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.founder-links a {
+  color: var(--teal);
+  font-weight: bold;
+  text-underline-offset: 4px;
+}
+
+.founder-quote {
+  margin: 36px 0 0;
+  padding: 24px 28px;
+  border-left: 4px solid var(--teal);
+  border-radius: 0 10px 10px 0;
+  background: var(--light);
+}
+
+.founder-quote blockquote {
+  margin: 0;
+  color: var(--navy);
+  font-size: 19px;
+}
+
+.founder-quote blockquote p {
+  margin: 0 0 18px;
+}
+
+.founder-quote blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.founder-quote figcaption {
+  margin-top: 20px;
+  font-size: 15px;
+}
+
+@media (max-width: 700px) {
+  .founder-profile {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .founder-photo {
+    max-width: 280px;
+  }
+
+  .founder-quote {
+    padding: 20px;
+  }
+}
   </style>
   <script type="application/ld+json">
 {
@@ -313,21 +399,100 @@ header .wrap {
     <h2>About CIMCI</h2>
 
     <p class="intro">
-      CIMCI-Center for Industrial Materials and Catalysis
-      Innovation LLC-is a company based in Columbia,
-      South Carolina, focused on addressing industrial
-      challenges through scientific research and
-      technology development.
+      CIMCI—Center for Industrial Materials and Catalysis
+      Innovation LLC—is based in Columbia, South Carolina.
+      We focus on solving industrial challenges while
+      developing new technologies and accelerating their
+      transition from laboratory discovery toward
+      plant-scale application.
     </p>
 
     <p class="intro" style="margin-top: 20px;">
-      Our focus spans advanced materials, catalysis,
-      chemical process innovation, and AI-guided scientific
-      discovery. We seek to collaborate with industrial
-      companies and research institutions to develop
-      practical solutions that improve process efficiency,
-      sustainability, and competitiveness.
+      Through advanced materials, catalysis, chemical
+      process innovation, and AI-guided scientific discovery,
+      we seek to connect researchers and industrial partners
+      to develop practical solutions for more efficient,
+      sustainable, and competitive manufacturing.
     </p>
+
+    <div class="founder-profile">
+      <img
+        class="founder-photo"
+        src="./YI.webp"
+        alt="Yanjiao Yi, Ph.D., Founder and Managing Member of CIMCI"
+        loading="lazy"
+      >
+
+      <div class="founder-bio">
+        <p class="label">Meet the Founder</p>
+        <h3>Yanjiao (Emma) Yi, Ph.D.</h3>
+        <p class="founder-title">
+          Founder &amp; Managing Member
+        </p>
+
+        <p>
+          Dr. Yanjiao Yi is a chemical engineer and catalysis
+          researcher with experience in catalyst development,
+          advanced materials, reactor testing, and
+          multidisciplinary research leadership. She earned
+          her Ph.D. in Chemical Engineering from Dalian
+          University of Technology.
+        </p>
+
+        <p>
+          Her research experience spans hydrogen technologies,
+          plastics upcycling, critical-materials recovery,
+          and energy-efficient chemical processing. Her work
+          includes catalyst synthesis and characterization,
+          reactor-system development, research coordination,
+          and mentoring researchers.
+        </p>
+
+        <p>
+          She founded CIMCI to connect scientific discovery
+          with industrial needs. Her vision is to bring
+          researchers and industrial partners together to
+          solve practical problems, develop new technologies,
+          and accelerate their advancement from laboratory
+          discovery through pilot testing toward plant-scale
+          application.
+        </p>
+
+        <div class="founder-links">
+          <a href="https://www.linkedin.com/in/emma-yanjiao-yi-3774335b/">
+            LinkedIn profile
+          </a>
+          <a href="https://sc.edu/study/colleges_schools/engineering_and_computing/faculty-staff/yanjiao_yi.php">
+            University of South Carolina profile
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <figure class="founder-quote">
+      <blockquote>
+        <p>
+          “It would be exciting to see more catalyst
+          discoveries move from the laboratory into
+          industry—improving energy efficiency, lowering
+          production costs, and opening new reaction
+          pathways and applications.
+        </p>
+        <p>
+          Beyond catalysis, by combining scientific discovery
+          with AI and other emerging technologies, we can
+          help solve industrial challenges, advance
+          manufacturing, and expand access to essential
+          materials and products—working toward a future
+          of material abundance for everyone.”
+        </p>
+      </blockquote>
+
+      <figcaption>
+        — <strong>Yanjiao Yi, Ph.D.</strong><br>
+        Founder &amp; Managing Member, CIMCI
+      </figcaption>
+    </figure>
   </div>
 </section>
     <section id="focus" class="light">
