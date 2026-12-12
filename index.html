@@ -38,12 +38,23 @@
       padding-bottom: 18px;
     }
     .brand {
-      color: var(--navy);
-      font-size: 28px;
-      font-weight: bold;
-      letter-spacing: 3px;
-      text-decoration: none;
-    }
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand img {
+  display: block;
+  height: 100px;
+  width: auto;
+}
+
+@media (max-width: 600px) {
+  .brand img {
+    height: 75px;
+  }
+}
     nav { display: flex; gap: 24px; flex-wrap: wrap; }
     nav a { color: var(--navy); text-decoration: none; }
     nav a:hover { color: var(--teal); }
@@ -166,7 +177,9 @@
 <body>
   <header>
     <div class="wrap">
-      <a class="brand" href="./" aria-label="CIMCI home">CIMCI</a>
+      <a class="brand" href="./" aria-label="CIMCI home">
+  <img src="./cimci-logo.webp" alt="CIMCI logo">
+</a>
       <nav aria-label="Main navigation">
         <a href="#mission">Our Mission</a>
         <a href="#focus">Our Focus</a>
