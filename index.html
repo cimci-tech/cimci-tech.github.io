@@ -336,6 +336,35 @@ header .wrap {
     padding: 20px;
   }
 }
+/* Mobile layout for founder's message */
+@media (max-width: 768px) {
+
+  .founder-profile {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px;
+  }
+
+  .founder-profile .founder-photo {
+    order: 1 !important;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    justify-self: center;
+  }
+
+  .founder-profile .founder-quote {
+    order: 2 !important;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0 !important;
+    padding: 24px;
+    overflow-wrap: break-word;
+  }
+
+}
+    
   </style>
   <script type="application/ld+json">
 {
