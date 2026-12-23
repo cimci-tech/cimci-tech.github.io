@@ -364,7 +364,25 @@ header .wrap {
   }
 
 }
-    
+   .header-brand {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.header-linkedin {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-linkedin:hover {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+} 
   </style>
   <script type="application/ld+json">
 {
@@ -406,9 +424,18 @@ header .wrap {
 <body>
   <header>
     <div class="wrap">
-      <a class="brand" href="./" aria-label="CIMCI home">
-  <img src="./cimci-logo.webp" alt="CIMCI logo">
-</a>
+<div class="header-brand">
+  <a class="brand" href="./" aria-label="CIMCI home">
+    <img src="./cimci-logo.webp" alt="CIMCI logo">
+  </a>
+
+  <a class="header-linkedin"
+     href="https://www.linkedin.com/company/center-for-industrial-materials-and-catalysis-innovation/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Follow us on LinkedIn ↗
+  </a>
+</div>
       <nav aria-label="Main navigation">      
 <a href="#mission">Our Mission</a>
 <a href="#focus">Our Focus</a>
